@@ -2360,6 +2360,26 @@
     }
   },
   {
+    "file": "Tee'd Off (Gottlieb 1993)_Bigus(MOD)3.0.vbs.original",
+    "sha256": "8cdf24e660f26d33a36f6c59d41ccbbddfd4a240f2e9d416c118b10068ecb2a5",
+    "url": "https://raw.githubusercontent.com/jsm174/vpx-standalone-scripts/refs/heads/master/Tee'd Off (Gottlieb 1993)_Bigus(MOD)3.0/Tee'd Off (Gottlieb 1993)_Bigus(MOD)3.0.vbs.original",
+    "patched": {
+      "file": "Tee'd Off (Gottlieb 1993)_Bigus(MOD)3.0.vbs",
+      "sha256": "9c0312a1d387c9172f600e0c02740079d8aa17e6a1b584a23c45af06d7b84d40",
+      "url": "https://raw.githubusercontent.com/jsm174/vpx-standalone-scripts/refs/heads/master/Tee'd Off (Gottlieb 1993)_Bigus(MOD)3.0/Tee'd Off (Gottlieb 1993)_Bigus(MOD)3.0.vbs"
+    }
+  },
+  {
+    "file": "Tee'd Off (Gottlieb 1993)_Bigus(MOD)3.1.vbs.original",
+    "sha256": "b2dff40057f3602fb869f026557125f55888de6674d671e0a03c2d8b2f343217",
+    "url": "https://raw.githubusercontent.com/jsm174/vpx-standalone-scripts/refs/heads/master/Tee'd Off (Gottlieb 1993)_Bigus(MOD)3.1/Tee'd Off (Gottlieb 1993)_Bigus(MOD)3.1.vbs.original",
+    "patched": {
+      "file": "Tee'd Off (Gottlieb 1993)_Bigus(MOD)3.1.vbs",
+      "sha256": "0cbf646b6dd783bc038d5512e0009886b864261d9c44fc6b27f865aa1748a9cf",
+      "url": "https://raw.githubusercontent.com/jsm174/vpx-standalone-scripts/refs/heads/master/Tee'd Off (Gottlieb 1993)_Bigus(MOD)3.1/Tee'd Off (Gottlieb 1993)_Bigus(MOD)3.1.vbs"
+    }
+  },
+  {
     "file": "VP10-Terminator 3 (Stern 2003) Hanibal v1.5.vbs.original",
     "sha256": "33aaf9c0d4b89d15b57a0295f568f8fcce3381035f0749a9a0cd05981802e8b6",
     "url": "https://raw.githubusercontent.com/jsm174/vpx-standalone-scripts/refs/heads/master/Terminator 3 (Stern 2003) Hanibal v1.5/VP10-Terminator 3 (Stern 2003) Hanibal v1.5.vbs.original",
