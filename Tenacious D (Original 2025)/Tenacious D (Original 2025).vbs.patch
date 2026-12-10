@@ -1,0 +1,33 @@
+--- "Tenacious D (Original 2025).vbs.original"	2026-12-10 13:51:00.000000000 +0100
++++ "Tenacious D (Original 2025).vbs"	2026-12-10 13:52:00.000000000 +0100
+@@ -9,7 +9,7 @@
+ 
+ 'Const BallsSize = 50
+ 
+-Const cGameName="TenaciousD",UseSolenoids=2,UseLamps=0,UseGI=0,SSolenoidOn="SolOn",SSolenoidOff="SolOff", SCoin="coin"
++Const cGameName="fpwr2_l2",UseSolenoids=2,UseLamps=0,UseGI=0,SSolenoidOn="SolOn",SSolenoidOff="SolOff", SCoin="coin"
+ 
+ LoadVPM "01560000", "S7.VBS", 3.26
+ 
+@@ -2933,7 +2933,7 @@
+ 			FlexDMD.Show = False
+ 			FlexDMD.Run = False
+ 			FlexDMD = NULL
+-		Controller.Games(cGameName).Settings.Value("showpindmd")=ExternalEnabled
++'		Controller.Games(cGameName).Settings.Value("showpindmd")=ExternalEnabled
+ 		End if
+ 	End if
+ End Sub
+@@ -3855,9 +3855,9 @@
+ 	.GetImage("Ball1").Visible = False
+ 	.GetImage("Ball2").Visible = False
+ 	.GetImage("Ball3").Visible = False
+-	If BallsInPlay >0 Then.GetImage("Ball1").Visible = True 
+-	If BallsInPlay >1 Then.GetImage("Ball2").Visible = True 
+-	If BallsInPlay >2 Then.GetImage("Ball3").Visible = True 
++	If BallsInPlay >0 Then .GetImage("Ball1").Visible = True 
++	If BallsInPlay >1 Then .GetImage("Ball2").Visible = True 
++	If BallsInPlay >2 Then .GetImage("Ball3").Visible = True 
+ 
+ End If
+ 
