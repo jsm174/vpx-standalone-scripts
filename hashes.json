@@ -2380,6 +2380,16 @@
     }
   },
   {
+    "file": "Tenacious D (Original 2025).vbs.original",
+    "sha256": "d915f6ebc846fc950a9e00c56a62bbed2b1b83cd6310b9c1049f66eaa8e324ad",
+    "url": "https://raw.githubusercontent.com/jsm174/vpx-standalone-scripts/refs/heads/master/Tenacious D (Original 2025)/Tenacious D (Original 2025).vbs.original",
+    "patched": {
+      "file": "Tenacious D (Original 2025).vbs",
+      "sha256": "8836056a08c1d009a044beebfd70bf35f095ca29a6b2299824f2cc3da53860a2",
+      "url": "https://raw.githubusercontent.com/jsm174/vpx-standalone-scripts/refs/heads/master/Tenacious D (Original 2025)/Tenacious D (Original 2025).vbs"
+    }
+  },
+  {
     "file": "VP10-Terminator 3 (Stern 2003) Hanibal v1.5.vbs.original",
     "sha256": "33aaf9c0d4b89d15b57a0295f568f8fcce3381035f0749a9a0cd05981802e8b6",
     "url": "https://raw.githubusercontent.com/jsm174/vpx-standalone-scripts/refs/heads/master/Terminator 3 (Stern 2003) Hanibal v1.5/VP10-Terminator 3 (Stern 2003) Hanibal v1.5.vbs.original",

@@ -1,5 +1,5 @@
---- "Tenacious D (Original 2025).vbs.original"	2026-12-10 13:51:00.000000000 +0100
-+++ "Tenacious D (Original 2025).vbs"	2026-12-10 13:52:00.000000000 +0100
+--- Tenacious D (Original 2025).vbs.original
++++ Tenacious D (Original 2025).vbs
 @@ -9,7 +9,7 @@
  
  'Const BallsSize = 50
@@ -18,16 +18,3 @@
  		End if
  	End if
  End Sub
-@@ -3855,9 +3855,9 @@
- 	.GetImage("Ball1").Visible = False
- 	.GetImage("Ball2").Visible = False
- 	.GetImage("Ball3").Visible = False
--	If BallsInPlay >0 Then.GetImage("Ball1").Visible = True 
--	If BallsInPlay >1 Then.GetImage("Ball2").Visible = True 
--	If BallsInPlay >2 Then.GetImage("Ball3").Visible = True 
-+	If BallsInPlay >0 Then .GetImage("Ball1").Visible = True 
-+	If BallsInPlay >1 Then .GetImage("Ball2").Visible = True 
-+	If BallsInPlay >2 Then .GetImage("Ball3").Visible = True 
- 
- End If
- 
